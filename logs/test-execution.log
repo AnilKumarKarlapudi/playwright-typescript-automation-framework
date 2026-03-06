@@ -1,0 +1,126 @@
+2026-03-06T13:21:48.365Z [INFO]: Navigating to Login Page
+2026-03-06T13:21:48.371Z [INFO]: Routing the page navigation
+2026-03-06T13:21:48.913Z [INFO]: Navigating to Login Page
+2026-03-06T13:21:48.919Z [INFO]: Routing the page navigation
+2026-03-06T13:21:53.805Z [INFO]: Navigating to Login Page
+2026-03-06T13:21:53.811Z [INFO]: Routing the page navigation
+2026-03-06T13:21:59.341Z [INFO]: Entering text into element
+2026-03-06T13:22:02.969Z [INFO]: Entering text into element
+2026-03-06T13:22:03.023Z [INFO]: Entering text into element
+2026-03-06T13:22:04.438Z [INFO]: Entering text into element
+2026-03-06T13:22:05.483Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:22:06.403Z [INFO]: Fetching text from element
+2026-03-06T13:22:08.121Z [INFO]: Entering text into element
+2026-03-06T13:22:08.161Z [INFO]: Entering text into element
+2026-03-06T13:22:09.169Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:22:09.212Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:22:09.971Z [INFO]: Fetching text from element
+2026-03-06T13:22:10.076Z [INFO]: Fetching text from element
+2026-03-06T13:31:29.479Z [INFO]: Navigating to Login Page
+2026-03-06T13:31:29.500Z [INFO]: Routing the page navigation
+2026-03-06T13:31:29.637Z [INFO]: Navigating to Login Page
+2026-03-06T13:31:29.643Z [INFO]: Routing the page navigation
+2026-03-06T13:31:31.112Z [INFO]: Navigating to Login Page
+2026-03-06T13:31:31.119Z [INFO]: Routing the page navigation
+2026-03-06T13:31:40.121Z [INFO]: Entering text into element
+2026-03-06T13:31:40.855Z [INFO]: Entering text into element
+2026-03-06T13:31:42.504Z [INFO]: Entering text into element
+2026-03-06T13:31:45.261Z [INFO]: Entering text into element
+2026-03-06T13:31:45.981Z [INFO]: Entering text into element
+2026-03-06T13:31:46.310Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:31:47.136Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:31:47.509Z [INFO]: Fetching text from element
+2026-03-06T13:31:47.766Z [INFO]: Entering text into element
+2026-03-06T13:31:47.932Z [INFO]: Fetching text from element
+2026-03-06T13:31:48.900Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:31:50.215Z [INFO]: Fetching text from element
+2026-03-06T13:33:30.486Z [INFO]: Navigating to Login Page
+2026-03-06T13:33:30.494Z [INFO]: Routing the page navigation
+2026-03-06T13:33:40.276Z [INFO]: Entering text into element
+2026-03-06T13:33:45.351Z [INFO]: Entering text into element
+2026-03-06T13:33:46.387Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:33:46.985Z [INFO]: Fetching text from element
+2026-03-06T13:34:16.847Z [INFO]: Navigating to Login Page
+2026-03-06T13:34:16.853Z [INFO]: Routing the page navigation
+2026-03-06T13:34:25.961Z [INFO]: Entering text into element
+2026-03-06T13:34:31.093Z [INFO]: Entering text into element
+2026-03-06T13:34:32.135Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:34:32.938Z [INFO]: Fetching text from element
+2026-03-06T13:35:16.027Z [INFO]: Navigating to Login Page
+2026-03-06T13:35:16.052Z [INFO]: Routing the page navigation
+2026-03-06T13:35:25.629Z [INFO]: Entering text into element
+2026-03-06T13:35:30.809Z [INFO]: Entering text into element
+2026-03-06T13:35:31.875Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:35:33.043Z [INFO]: Fetching text from element
+2026-03-06T13:36:36.257Z [INFO]: Navigating to Login Page
+2026-03-06T13:36:36.263Z [INFO]: Routing the page navigation
+2026-03-06T13:36:45.496Z [INFO]: Entering text into element
+2026-03-06T13:36:50.622Z [INFO]: Entering text into element
+2026-03-06T13:36:51.735Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:36:52.725Z [INFO]: Fetching text from element
+2026-03-06T13:37:27.557Z [INFO]: Navigating to Login Page
+2026-03-06T13:37:27.563Z [INFO]: Routing the page navigation
+2026-03-06T13:37:30.594Z [INFO]: Navigating to Login Page
+2026-03-06T13:37:30.601Z [INFO]: Routing the page navigation
+2026-03-06T13:37:38.864Z [INFO]: Entering text into element
+2026-03-06T13:37:39.527Z [INFO]: Entering text into element
+2026-03-06T13:37:41.371Z [INFO]: Navigating to Login Page
+2026-03-06T13:37:41.378Z [INFO]: Routing the page navigation
+2026-03-06T13:37:44.075Z [INFO]: Entering text into element
+2026-03-06T13:37:45.038Z [INFO]: Entering text into element
+2026-03-06T13:37:45.189Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:37:46.071Z [INFO]: Fetching text from element
+2026-03-06T13:37:46.509Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:37:47.878Z [INFO]: Fetching text from element
+2026-03-06T13:37:50.682Z [INFO]: Entering text into element
+2026-03-06T13:37:55.842Z [INFO]: Entering text into element
+2026-03-06T13:37:56.908Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:37:57.887Z [INFO]: Fetching text from element
+2026-03-06T13:38:31.786Z [INFO]: Navigating to Login Page
+2026-03-06T13:38:31.793Z [INFO]: Routing the page navigation
+2026-03-06T13:38:41.231Z [INFO]: Entering text into element
+2026-03-06T13:38:46.385Z [INFO]: Entering text into element
+2026-03-06T13:38:47.449Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:38:48.341Z [INFO]: Fetching text from element
+2026-03-06T13:39:11.769Z [INFO]: Navigating to Login Page
+2026-03-06T13:39:11.776Z [INFO]: Routing the page navigation
+2026-03-06T13:39:20.995Z [INFO]: Entering text into element
+2026-03-06T13:39:26.138Z [INFO]: Entering text into element
+2026-03-06T13:39:27.212Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:39:28.348Z [INFO]: Fetching text from element
+2026-03-06T13:39:53.779Z [INFO]: Navigating to Login Page
+2026-03-06T13:39:53.784Z [INFO]: Routing the page navigation
+2026-03-06T13:39:56.264Z [INFO]: Navigating to Login Page
+2026-03-06T13:39:56.319Z [INFO]: Routing the page navigation
+2026-03-06T13:40:04.792Z [INFO]: Entering text into element
+2026-03-06T13:40:05.899Z [INFO]: Entering text into element
+2026-03-06T13:40:06.306Z [INFO]: Navigating to Login Page
+2026-03-06T13:40:06.316Z [INFO]: Routing the page navigation
+2026-03-06T13:40:09.939Z [INFO]: Entering text into element
+2026-03-06T13:40:11.071Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:40:11.482Z [INFO]: Entering text into element
+2026-03-06T13:40:11.869Z [INFO]: Fetching text from element
+2026-03-06T13:40:13.044Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:40:14.753Z [INFO]: Fetching text from element
+2026-03-06T13:40:15.179Z [INFO]: Entering text into element
+2026-03-06T13:40:20.436Z [INFO]: Entering text into element
+2026-03-06T13:40:21.512Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:40:22.571Z [INFO]: Fetching text from element
+2026-03-06T13:40:54.808Z [INFO]: Navigating to Login Page
+2026-03-06T13:40:54.815Z [INFO]: Routing the page navigation
+2026-03-06T13:41:25.029Z [INFO]: Entering text into element
+2026-03-06T13:41:30.135Z [INFO]: Entering text into element
+2026-03-06T13:41:31.189Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:41:31.880Z [INFO]: Fetching text from element
+2026-03-06T13:41:48.633Z [INFO]: Navigating to Login Page
+2026-03-06T13:41:48.640Z [INFO]: Routing the page navigation
+2026-03-06T13:42:07.225Z [INFO]: Entering text into element
+2026-03-06T13:42:12.387Z [INFO]: Entering text into element
+2026-03-06T13:42:13.453Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:42:14.580Z [INFO]: Fetching text from element
+2026-03-06T13:42:27.653Z [INFO]: Navigating to Login Page
+2026-03-06T13:42:27.660Z [INFO]: Routing the page navigation
+2026-03-06T13:42:43.434Z [INFO]: Entering text into element
+2026-03-06T13:42:48.624Z [INFO]: Entering text into element
+2026-03-06T13:42:49.673Z [INFO]: Clicking element: locator('button[type="submit"]')
+2026-03-06T13:42:50.693Z [INFO]: Fetching text from element
