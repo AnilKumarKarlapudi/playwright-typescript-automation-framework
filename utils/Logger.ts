@@ -22,11 +22,13 @@ export class Logger {
   });
 
   static info(message: string) {
-    this.logger.info(message);
+    //this.logger.info(message);
+    console.log("INFO:", message);
   }
 
   static error(message: string) {
-    this.logger.error(message);
+    //this.logger.error(message);
+    console.error("ERROR:", message);
   }
 
   static warn(message: string) {

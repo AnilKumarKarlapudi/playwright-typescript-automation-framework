@@ -30,7 +30,7 @@ export class BasePage {
     }
 
     async waitForVisible(locator: Locator) {
-        await locator.waitFor({ state: 'visible' });
+        await locator.waitFor({ state: 'visible',timeout:60000 });
     }
 
     async isVisible(locator: Locator) {

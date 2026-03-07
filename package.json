@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+
+    "smoke": "playwright test --grep @smoke",
+    "api": "playwright test --grep @api",
+    "ui": "playwright test --grep @ui"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
