@@ -83,6 +83,7 @@
 /* Below code implementation for Parallel Cross-Browser Execution Framework(Enterprise Level)  */
 
 import { defineConfig, devices } from '@playwright/test';
+import env from './utils/envLoader';
 
 export default defineConfig({
 
@@ -96,11 +97,12 @@ export default defineConfig({
 
   reporter: [
     ['list'],
-    ['html', { open: 'never' }]
+    ['html', { outputFolder: 'playwright-report', open: 'never' }],
+    ['allure-playwright']
   ],
 
   use: {
-    baseURL: 'https://the-internet.herokuapp.com',
+    baseURL: env.baseUrl,
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
     video: 'retain-on-failure'
